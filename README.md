@@ -1,0 +1,2 @@
+# -Real-Estate-House-Price-Prediction-Using-Machine-Learning
+This repository features a robust, industry-scale machine learning pipeline engineered to predict residential property prices in India's dynamic housing market. Leveraging advanced regression algorithms and 330,000+ real property records, this project delivers actionable pricing intelligence for buyers, sellers, and real estate professionals.
