@@ -80,11 +80,17 @@ Modular code blocks for easy adaptation and scaling
 ## 📊 Example Model Results
 
 Model	Validation R²	RMSE (approx.)
+
 Linear Regression	0.61	(depends on split)
+
 Decision Tree	0.77	...
+
 Random Forest	0.82	...
+
 XGBoost	0.84	...
+
 LightGBM	0.85	...
+
 Actual values will depend on dataset and train/test split; see notebook for graphics and comparisons.
 
 ---
